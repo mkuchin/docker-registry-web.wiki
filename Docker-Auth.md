@@ -10,4 +10,11 @@ https://github.com/SUSE/Portus/blob/a0cea2af4227f86c447033f5052a7d5c85c44ebb/lib
 
 http://connect2id.com/products/nimbus-jose-jwt/examples/jwt-with-rsa-signature
 
-test
+todo
+
+User has roles
+Roles has acl
+acl - permission for ip, name and repository
+persmissions -- pull, push, admin
+ip & repo checks by start of string
+For many permissions the highest will be used for repo
