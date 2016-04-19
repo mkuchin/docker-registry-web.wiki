@@ -13,8 +13,13 @@ http://connect2id.com/products/nimbus-jose-jwt/examples/jwt-with-rsa-signature
 todo
 
 User has roles
+
 Roles has acl
+
 acl - permission for ip, name and repository
+
 persmissions -- pull, push, admin
+
 ip & repo checks by start of string
+
 For many permissions the highest will be used for repo
