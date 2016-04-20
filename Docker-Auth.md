@@ -17,8 +17,10 @@ Users can be created-updated-deleted via administration UI
 ![Users](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/users.png)
 ![user create](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-add.png)
 ![users show](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-show.png)
-![user edit](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-modify.png)
+
+# User Roles can be added or deleted on edit user page
 ![add user role](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-select-role.png)
+![user edit](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-modify.png)
 
 # Roles
 
@@ -32,11 +34,6 @@ Permission contain ip, repository and type:  pull, push, admin. Ip & repo checks
 At result, user can has different permission types from roles. The highest will be used for repo
 
 ![role permissions](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/role-selecting-permission.png)
-
-Roles can be added on edit user page
-
-
-
 
 # Examples of roles
 
