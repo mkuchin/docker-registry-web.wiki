@@ -18,7 +18,8 @@ Users can be created-updated-deleted via administration UI
 ![user create](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-add.png)
 ![users show](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-show.png)
 
-# User Roles can be added or deleted on edit user page
+ User Roles can be added or deleted on edit user page
+
 ![add user role](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-select-role.png)
 ![user edit](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-modify.png)
 
