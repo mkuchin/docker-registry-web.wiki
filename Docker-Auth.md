@@ -23,3 +23,19 @@ persmissions -- pull, push, admin
 ip & repo checks by start of string
 
 For many permissions the highest will be used for repo
+![roles](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/roles.png)
+![add role](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/role-add.png)
+![role permissions](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/role-selecting-permission.png)
+
+
+
+![Users](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/users.png)
+![user create](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-add.png)
+![users show](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-show.png)
+![user edit](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-modify.png)
+![add user role](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/user-add.png)
+
+![role read all example](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/role-show-read-all.png)
+![role push all example](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/role-show-push-hello.png)
+![role jenkins example](https://github.com/mkuchin/docker-registry-web/blob/auth/docs/images/role-jenkins.png)
+
